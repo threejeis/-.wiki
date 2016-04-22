@@ -18,6 +18,7 @@
 ## 04-22
 ### Commands
 * rm
+
 ### Bash Academy
 redo your_name.sh
 
