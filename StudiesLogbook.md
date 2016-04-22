@@ -9,7 +9,11 @@
 ### Vim
 * :q
 * :help
-* insert mode: i, a
+* i
+* a
+* :w
+* x
+* u
 
 ## 04-22
 ### Commands
@@ -17,4 +21,4 @@
 ### Bash Academy
 redo your_name.sh
 
-* 2: Command and Argument
+## 04-24
