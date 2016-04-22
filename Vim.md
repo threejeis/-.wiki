@@ -1,0 +1,1 @@
+* [Vim Novice Videos](http://derekwyatt.org/vim/tutorials/novice/#Welcome)
