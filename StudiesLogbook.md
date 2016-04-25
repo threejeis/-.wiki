@@ -6,6 +6,7 @@
 * ls
 * man
 * read
+* echo
 
 ### Vim
 * :q
@@ -23,4 +24,22 @@
 ### Bash Academy
 redo your_name.sh
 
-## 04-24
+## 04-25
+### Bash
+* redo your_name.sh
+
+### Commands
+* clear
+* mv
+* read -p
+
+### Vim
+* w, W
+* e, E
+* 0
+* $
+* b, B
+* ge, gE
+* f, F
+* t, T
+
