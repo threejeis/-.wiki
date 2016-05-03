@@ -45,3 +45,26 @@ redo your_name.sh
 
 ## 04-29
 * Review
+
+# 2016-05
+## 05-03
+
+### Vim
+* ^b
+* ^f
+* ^u
+* ^d
+* H
+* M
+* L
+* gg
+* G / {n}G
+* *
+* #
+* /
+* ?
+* n / N
+* :set nu / :set nonu
+
+
+
