@@ -67,6 +67,7 @@ redo your_name.sh
 * :set nu / :set nonu
 * q!
 
+## 05-06
 
 
 
