@@ -69,5 +69,11 @@ redo your_name.sh
 
 ## 05-06
 
-
-
+```
+read -p "Your name? " name
+if [[ $name = $USER ]]; then
+    echo "Hello, me."
+else
+    echo "Hello, $name."
+fi
+```
