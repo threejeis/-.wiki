@@ -89,4 +89,17 @@ fi
 * {
 * %
 
+### Bash
+* / : root directory
+* .. : parent directory
+* . : self directory
+* ls -a
+* ls -l
+```
+type, mode, owner, group
+- rw- rw- r-- 1 juhojung juhojung 17 Arp 19 19:21 gretting.txt
+
+```
+* chmod
+
 
