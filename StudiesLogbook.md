@@ -105,4 +105,9 @@ type, mode, owner, group
 ## 05-22
 * review
 
+```
+    [ var=value ... ] name [ arg ... ] [ redirection ... ]
 
+echo "Hello world!"
+IFS=, read -a fields < file
+```
