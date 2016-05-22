@@ -106,8 +106,8 @@ type, mode, owner, group
 * review
 
 ```
-    [ var=value ... ] name [ arg ... ] [ redirection ... ]
+[ var=value ... ] name [ arg ... ] [ redirection ... ]
 
-echo "Hello world!"
-IFS=, read -a fields < file
+echo "Hello world!" > file
+read fields < file
 ```
