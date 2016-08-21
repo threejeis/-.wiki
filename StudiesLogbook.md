@@ -112,4 +112,10 @@ echo "Hello world!" > file
 read fields < file
 ```
 
-## 05-29
+## 08-21
+
+### PYMC
+* which
+* source venv/bin/activate
+
+
