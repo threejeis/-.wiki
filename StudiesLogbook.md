@@ -117,5 +117,7 @@ read fields < file
 ### PYMC
 * which
 * source venv/bin/activate
+* more/less
+  * java |& less
 
 
