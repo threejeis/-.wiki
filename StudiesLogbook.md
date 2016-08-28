@@ -120,4 +120,14 @@ read fields < file
 * more/less
   * java |& less
 
+## 08-27
+
+### PYMC
+* ps -a
+* kill
+#### Python
+* from mcpi.minecraft import Minecraft
+
+
+
 
