@@ -128,6 +128,19 @@ read fields < file
 #### Python
 * from mcpi.minecraft import Minecraft
 
+## 09-11
+### PYMC
+* Start server
+* Run python shell
+  * source venv/bin/activate
 
+### Python
+** ^P ^N
+** ^F ^B
+### Bash
+* ifconfig
+* cd ..
+* cp
 
+ 
 
