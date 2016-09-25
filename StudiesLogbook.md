@@ -133,6 +133,7 @@ read fields < file
 * Start server
 * Run python shell
   * source venv/bin/activate
+* player.setTilePos, player.setPos
 
 ### Python
 ** ^P ^N
@@ -142,5 +143,12 @@ read fields < file
 * cd ..
 * cp
 
- 
+## 09-25
+### PYMC
+* time.sleep
+* Variable, Value, Type(int, float, string, boolean, list)
+* Operator Function
+* setBlock
+
+* API Reference: http://www.stuffaboutcode.com/p/minecraft-api-reference.html
 
