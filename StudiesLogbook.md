@@ -152,3 +152,8 @@ read fields < file
 
 * API Reference: http://www.stuffaboutcode.com/p/minecraft-api-reference.html
 
+## 09-27
+### PYMC
+* mc.player.setTilePos()
+* superJump
+* blockBelow
