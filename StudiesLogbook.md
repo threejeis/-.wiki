@@ -162,3 +162,10 @@ read fields < file
 ### PYMC
 * building.py
 * spire.py
+
+## 10-04
+### PYMC
+* mc.postToChat()
+### python
+* print()
+* str()
