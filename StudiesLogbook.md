@@ -169,3 +169,14 @@ read fields < file
 ### python
 * print()
 * str()
+
+## 10-09
+### PYMC
+* input()
+* int()
+* float()
+
+## next
+* try:
+  except:
+
