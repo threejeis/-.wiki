@@ -176,7 +176,11 @@ read fields < file
 * int()
 * float()
 
-## next
+## 10-25
+### Python
 * try:
   except:
-
+### Bash
+* mkdir, rmdir
+### Vim
+* >> <<
