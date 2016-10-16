@@ -180,7 +180,12 @@ read fields < file
 ### Python
 * try:
   except:
+
 ### Bash
 * mkdir, rmdir
+
 ### Vim
-* >> <<
+* >>
+  * {number}>>
+* <<
+ 
