@@ -176,7 +176,7 @@ read fields < file
 * int()
 * float()
 
-## 10-25
+## 10-16
 ### Python
 * try:
   except:
@@ -188,4 +188,19 @@ read fields < file
 * >>
   * {number}>>
 * <<
+
+## 10-23
+
+### pymc
+* Boolean type
+  * True False
+  * bool()
+* None type
+* mc.setting()
+* mc.getBlock(x,y,z)
+* mc.getHeight(x,z)
+* aboveGround.py
+
+
+
  
