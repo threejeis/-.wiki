@@ -201,6 +201,11 @@ read fields < file
 * mc.getHeight(x,z)
 * aboveGround.py
 
+## 10-30
+### pymc
+* far_from_home.py
+* and or not
+* underwater.py
 
 
  
