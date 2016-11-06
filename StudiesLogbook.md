@@ -154,8 +154,7 @@ read fields < file
 
 ## 09-27
 ### PYMC
-* mc.player.setTilePos()
-* superJump
+11s  ws* superJump
 * blockBelow
 
 ## 10-01
@@ -206,6 +205,12 @@ read fields < file
 * far_from_home.py
 * and or not
 * underwater.py
+
+## 11-06
+### pymc
+* inTree.py
+* notAMelon.py
+
 
 
  
