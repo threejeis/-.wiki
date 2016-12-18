@@ -246,4 +246,6 @@ read fields < file
 
 ## 12-19
 * Review pymc
+* python function
+  * function([args...]) => apply function
 
