@@ -248,4 +248,9 @@ read fields < file
 * Review pymc
 * python function
   * function([args...]) => apply function
+* eval / apply
+* REPL (Read Eval Print Loop)
+
+
+
 
