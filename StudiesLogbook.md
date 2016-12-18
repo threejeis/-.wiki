@@ -219,8 +219,10 @@ read fields < file
 ## 12-18
 ### Bash
 * Redirection
+
   ```
   ls -a > out
   cat file > out
   ```
+* wc
  
