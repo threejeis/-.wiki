@@ -243,3 +243,7 @@ read fields < file
 * env
 * sort
 * diff
+
+## 12-19
+* Review pymc
+
