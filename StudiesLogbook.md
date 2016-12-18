@@ -219,10 +219,23 @@ read fields < file
 ## 12-18
 ### Bash
 * Redirection
+  * output redirection
 
   ```
   ls -a > out
   cat file > out
   ```
+ 
+ * input redirection
+
+  ```
+  juho you have to fill this example
+  ```
+  * pipe (|)
+
+  ```
+  echo tom | bash hello.sh 
+  ```
+
 * wc
  
