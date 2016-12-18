@@ -218,6 +218,7 @@ read fields < file
 * between_numbers.py
 
 ## 12-18
+* Review bash, vim
 ### Bash
 * Redirection
   * output redirection
