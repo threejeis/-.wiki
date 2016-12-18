@@ -216,4 +216,10 @@ read fields < file
 ### pymc
 * between_numbers.py
 
+## 12-18
+### Bash
+* Redirection
+  ls -a > out
+  cat file > out
+
  
