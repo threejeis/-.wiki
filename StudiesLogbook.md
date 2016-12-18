@@ -238,4 +238,5 @@ read fields < file
   ```
 
 * wc
+* env
  
