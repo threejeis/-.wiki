@@ -147,16 +147,16 @@ read fields < file
 ## 09-25
 ### PYMC
 * time.sleep
-* Variable, Value, Type(int, float, string, boolean, list)
+* Variable, Value, Type(int, float, string, boolean, list, class, object)
 * Operator Function
-* setBlock
+* mc.setBlock
 
 * API Reference: http://www.stuffaboutcode.com/p/minecraft-api-reference.html
 
 ## 09-27
 ### PYMC
-* superJump
-* blockBelow
+* super_jump.py
+* block_below.py
 
 ## 10-01
 ### PYMC
