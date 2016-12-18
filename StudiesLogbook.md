@@ -155,7 +155,7 @@ read fields < file
 
 ## 09-27
 ### PYMC
-11s  ws* superJump
+* superJump
 * blockBelow
 
 ## 10-01
@@ -241,3 +241,4 @@ read fields < file
 * wc
 * env
 * sort
+* diff
