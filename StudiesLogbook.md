@@ -147,7 +147,7 @@ read fields < file
 ## 09-25
 ### PYMC
 * time.sleep
-* Variable, Value, Type(int, float, string, boolean, list, class, object)
+* Variable, Value, Type(int, float, string, boolean, list, class, object, function)
 * Operator Function
 * mc.setBlock
 
