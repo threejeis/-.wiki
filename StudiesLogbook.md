@@ -213,13 +213,13 @@ read fields < file
 * inTree.py
 * notAMelon.py
 
-
 ## 11-10
 ### pymc
 * between_numbers.py
 
 ## 12-18
 * Review bash, vim
+
 ### Bash
 * Redirection
   * output redirection
