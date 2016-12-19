@@ -251,7 +251,7 @@ read fields < file
   * function([args...]) => apply function
 * eval / apply
 * REPL (Read Eval Print Loop)
-
-
-
-
+* Top 3
+  * input / output
+  * type / value / variable
+  * eval / apply
