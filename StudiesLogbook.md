@@ -258,3 +258,7 @@ read fields < file
 
 * v2
   * set_jump.py
+
+## 12-21
+* builing.py
+* zombies.py
