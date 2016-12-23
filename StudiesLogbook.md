@@ -262,3 +262,15 @@ read fields < file
 ## 12-21
 * builing.py
 * zombies.py
+
+## 12-23
+
+### Vim
+:!python %
+elif
+ 
+
+### pymc
+ * crater.py
+ * teleportScore.py
+
