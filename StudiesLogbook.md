@@ -274,3 +274,7 @@ elif
  * crater.py
  * teleportScore.py
 
+## 12-14
+ * telportLimit.py
+ * loop.py
+ 
