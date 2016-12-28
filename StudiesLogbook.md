@@ -274,7 +274,17 @@ elif
  * crater.py
  * teleportScore.py
 
-## 12-14
+## 12-24
  * telportLimit.py
  * loop.py
- 
+
+## 12-28
+### Vim
+ * @: (:w|!python %)
+ * @@
+### Python
+ * radom.randint
+### pymc
+ * randomTeleport.py
+ * waterCurse.py
+ * flowerTrail.py
