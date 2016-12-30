@@ -288,3 +288,9 @@ elif
  * randomTeleport.py
  * waterCurse.py
  * flowerTrail.py
+
+## 12-30
+### pymc
+ * divingContest.py - WIP
+
+
