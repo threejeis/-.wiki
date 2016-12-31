@@ -291,6 +291,11 @@ elif
 
 ## 12-30
 ### pymc
- * divingContest.py - WIP
+ * divingContest.py - Cancelled because Juho was sleepy.
 
+## 12-31
+### pymc
+ * divingContest.py
+ * password.py
+ * danceFloor.py
 
