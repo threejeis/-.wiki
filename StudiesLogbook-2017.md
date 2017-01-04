@@ -26,16 +26,12 @@ wordToNumber.py
 * return
 * assert
 
-## TDD 
+## TDD (Test Driven Development)
 1. Make a test for a small step
 2. Watch the test fail
 3. Pass the test
-4. Refactoring
+4. Refactoring (Clean up)
 5. Go to step 1
-
-
-
-
 
 
 
