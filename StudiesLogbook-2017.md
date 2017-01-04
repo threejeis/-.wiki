@@ -17,6 +17,25 @@
 * blockHunter.py
 * forest.py
 
+# 01/04
+## PYMC
+wordToNumber.py
+
+## Python
+* help()
+* return
+* assert
+
+## TDD 
+1. Make a test for a small step
+2. Watch the test fail
+3. Pass the test
+4. Refactoring
+5. Go to step 1
+
+
+
+
 
 
 
