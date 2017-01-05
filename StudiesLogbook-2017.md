@@ -39,7 +39,15 @@ wordToNumber.py
 * doubleTilHundered.py - Cancelled
 
 ## Vim
-* ya'
+* ya' yi' ya" yi" ya( yi(
+* ca' ci'
+* <ip
+
+# 01/06
+## VIM
+* :map <leader>r :w\|!python %<cr>
+
+## PYMC
 
 
 
