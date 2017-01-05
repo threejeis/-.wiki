@@ -33,8 +33,12 @@ wordToNumber.py
 4. Refactoring (Clean up)
 5. Go to step 1
 
-
-
+# 01/05
+## PYMC
+* chooseGreeting.py
+* doubleTilHundered.py - Cancelled
+## Vim
+* ya'
 
 
 
