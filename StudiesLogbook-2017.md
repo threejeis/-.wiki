@@ -39,7 +39,7 @@ wordToNumber.py
 * doubleTilHundered.py - Cancelled
 
 ## Vim
-* ya' yi' ya" yi" ya( yi(
+* ya' yi' ya" yi" ya( yi( yiW yaW
 * ca' ci'
 * <ip
 
@@ -48,7 +48,8 @@ wordToNumber.py
 * :map <leader>r :w\|!python %<cr>
 
 ## PYMC
-
+* doubleTilHundered.py
+* blocksEverywhere.py (def blocktype)
 
 
 
