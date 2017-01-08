@@ -51,5 +51,13 @@ wordToNumber.py
 * doubleTilHundered.py
 * blocksEverywhere.py (def blocktype)
 
+# 01/08
+## Python
+* pass
+* raise
+  * Exception
+  * AssertionError
+* global
 
-
+## PYMC
+* movingBlock.py - Cancelled
