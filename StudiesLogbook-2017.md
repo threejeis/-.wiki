@@ -61,3 +61,14 @@ wordToNumber.py
 
 ## PYMC
 * movingBlock.py - Cancelled
+
+# 01/09
+## bash
+* ps -aef |grep pattern
+
+
+## PYMC
+* blocktype.py
+* movingBlock.py
+
+
