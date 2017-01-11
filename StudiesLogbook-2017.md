@@ -80,5 +80,11 @@ wordToNumber.py
 
 * list.append(item)
 * list.insert(index, item)
+
 * len(list)
 * del list[index]
+
+## PYMC
+* highAndLow.py
+* progressBar.py
+
