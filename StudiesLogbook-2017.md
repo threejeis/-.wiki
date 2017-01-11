@@ -73,11 +73,12 @@ wordToNumber.py
 # 01/11
 ## Python
 * List
+  * Scalar type:
+    bool, int, char, float, function, None
+  * Collection type:
+    list [], tuple (), dictionary {}, string ''
 
- * Scalar type:
-   bool, string, int, float, function, None
-
- * Collection type:
-   list
-
-
+* list.append(item)
+* list.insert(index, item)
+* len(list)
+* del list[index]
