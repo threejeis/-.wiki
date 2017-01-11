@@ -66,9 +66,18 @@ wordToNumber.py
 ## bash
 * ps -aef |grep pattern
 
-
 ## PYMC
 * blocktype.py
 * movingBlock.py
+
+# 01/11
+## Python
+* List
+
+ * Scalar type:
+   bool, string, int, float, function, None
+
+ * Collection type:
+   list
 
 
