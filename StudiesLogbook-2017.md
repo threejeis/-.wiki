@@ -91,4 +91,10 @@ wordToNumber.py
 # 01-15
 * progressBar.py - Cancelled
 
+# 01-18
+* progressBar.py
+* string as list
+* tuple
+
+
 
