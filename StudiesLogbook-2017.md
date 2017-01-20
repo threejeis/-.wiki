@@ -96,5 +96,19 @@ wordToNumber.py
 * string as list
 * tuple
 
+# 01-20
+* Responsibility
+* Dependency
+
+## Python
+* random.uniform
+* += -= *= /=
+## Pymc
+* sliding.py
+* dateTuple.py
+
+
+
+
 
 
