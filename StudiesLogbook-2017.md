@@ -108,6 +108,9 @@ wordToNumber.py
 * sliding.py
 * dateTuple.py
 
+# 02/05
+* sliding.py bonus objective
+* randomBlock.py
 
 
 
