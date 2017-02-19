@@ -78,6 +78,7 @@ wordToNumber.py
   * Collection type:
     list [], tuple (), dictionary {}, string ''
 
+* list[index]
 * list.append(item)
 * list.insert(index, item)
 
@@ -112,7 +113,16 @@ wordToNumber.py
 * sliding.py bonus objective
 * randomBlock.py
 
+# 02/19
+* movingBlock with random blocktype
+* copyList.py
 
-
-
-
+## Python
+* id()
+* list()
+* in / not in
+* Dictionary
+  * dict['key']
+  * dict['new-key'] = new-val
+  * dict['old-key'] = val
+  * del dict['old-key']
