@@ -116,6 +116,7 @@ wordToNumber.py
 # 02/19
 * movingBlock with random blocktype
 * copyList.py
+  [:], list
 
 ## Python
 * id()
@@ -126,3 +127,8 @@ wordToNumber.py
   * dict['new-key'] = new-val
   * dict['old-key'] = val
   * del dict['old-key']
+
+# 02/26
+## Python
+* dict.copy
+* for var in list
