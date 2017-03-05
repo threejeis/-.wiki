@@ -129,6 +129,19 @@ wordToNumber.py
   * del dict['old-key']
 
 # 02/26
+## Pymc
+* Sightseeing.py
+
 ## Python
 * dict.copy
 * for var in list
+
+# 03/05
+## Pymc
+* Sightseeing.py
+* Stair.py
+
+## Python
+* range()
+* list()
+* reversed()
