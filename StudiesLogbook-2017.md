@@ -145,3 +145,12 @@ wordToNumber.py
 * range()
 * list()
 * reversed()
+
+# 03/15
+
+## Pymc
+* pillars.py
+* pyramid.py
+
+
+
