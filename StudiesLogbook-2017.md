@@ -152,5 +152,15 @@ wordToNumber.py
 * pillars.py
 * pyramid.py
 
+# 03/19
+## Python
+* loop over dictionary
+* for else
+* break
+
+## Pymc
+* diamondProspector.py
+
+
 
 
