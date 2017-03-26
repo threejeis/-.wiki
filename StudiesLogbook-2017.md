@@ -161,6 +161,12 @@ wordToNumber.py
 ## Pymc
 * diamondProspector.py
 
+# 03/26
+## Python
+* pprint
 
-
+## Pymc
+* rainbowStack.py
+* pixelArt.py
+* random2d.py
 
