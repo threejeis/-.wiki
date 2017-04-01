@@ -170,3 +170,10 @@ wordToNumber.py
 * pixelArt.py
 * random2d.py
 
+# 04/01
+## Python
+* random.choice
+
+## Pymc
+* brokenWall.py
+* cube.py
