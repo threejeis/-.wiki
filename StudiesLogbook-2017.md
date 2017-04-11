@@ -185,4 +185,13 @@ wordToNumber.py
 # 04/10
 ## Pymc
 * duplicateArea.py
+# 04/11
+* program, process
+## Python
+* file = open(filename, mode)
+* file.write
+* file.read
+* file.close
+* file.readline
+
 
