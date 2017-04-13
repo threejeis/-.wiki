@@ -199,3 +199,16 @@ wordToNumber.py
 ## Pymc
 * inputToDoList.py
 
+# 04/13
+## Python
+String.strip, String.lstrip, String.rstrip
+pickle
+from import as
+
+## Pymc
+* outputToDoList.py
+* saveStructure.py
+* loadStructure.py
+
+
+
