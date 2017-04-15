@@ -210,5 +210,11 @@ from import as
 * saveStructure.py
 * loadStructure.py
 
+# 04/15
+## Python
+* dir
+* pip search
 
-
+## Pymc
+* saveCollection.py
+* loadCollection.py
