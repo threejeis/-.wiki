@@ -10,4 +10,6 @@
   * https://www.reddit.com/r/pygame/comments/436gt1/fixing_pygame_on_os_x_el_capitan/
   * http://www.alexsilcock.net/notes/installing-python-3-pygame-and-pyopengl-on-mac-os-x-el-capitan/
   * Resolve with: http://www.alexsilcock.net/notes/installing-python-3-pygame-and-pyopengl-on-mac-os-x-el-capitan/
+* Minecraft like game: http://usingpython.com/pygame/
+
 
