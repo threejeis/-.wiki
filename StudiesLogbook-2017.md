@@ -233,3 +233,9 @@ from import as
 * displaySavedCollection.py
 * locationClass.py
 
+# 05/06
+* Tried but failed
+  * saveLocation.py
+  * loadLocation.py
+  * displayLocation.py
+
