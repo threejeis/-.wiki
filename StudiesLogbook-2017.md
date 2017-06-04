@@ -252,3 +252,8 @@ from import as
 # 05/28
 * birdClass.py
 * ghostHotel.py
+
+# 06/04
+* pygame ch2
+* pygame.Color, pygame.Rect
+* pygame.draw
