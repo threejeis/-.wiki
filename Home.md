@@ -12,4 +12,8 @@
   * Resolve with: http://www.alexsilcock.net/notes/installing-python-3-pygame-and-pyopengl-on-mac-os-x-el-capitan/
 * Minecraft like game: http://usingpython.com/pygame/
 
+## Dualshock 4
+* http://blog.mclemon.io/python-using-a-dualshock-4-with-pygame
+
+
 
