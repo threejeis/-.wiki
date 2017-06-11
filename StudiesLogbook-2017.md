@@ -257,3 +257,8 @@ from import as
 * pygame ch2
 * pygame.Color, pygame.Rect
 * pygame.draw
+
+# 06/11
+* pixelArray
+* animation
+* first git commit
