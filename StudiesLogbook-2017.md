@@ -262,3 +262,9 @@ from import as
 * pixelArray
 * animation
 * first git commit
+
+# 06/12
+* Font
+* Sound
+
+
