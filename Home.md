@@ -14,6 +14,7 @@
 
 ## Dualshock 4
 * http://blog.mclemon.io/python-using-a-dualshock-4-with-pygame
+* http://www.nerdparadise.com/programming/pygamejoystick
 
 
 
