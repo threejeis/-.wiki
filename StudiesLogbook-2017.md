@@ -267,4 +267,9 @@ from import as
 * Font
 * Sound
 
+# 06/17
+* ashAnimation with keyboard
 
+# 06/24
+* joystick.py
+* ashAnimation with joystick
