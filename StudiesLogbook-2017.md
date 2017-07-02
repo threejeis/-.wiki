@@ -273,3 +273,6 @@ from import as
 # 06/24
 * joystick.py
 * ashAnimation with joystick
+
+# 07/02
+* Memory puzzle
