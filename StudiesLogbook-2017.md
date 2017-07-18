@@ -276,3 +276,13 @@ from import as
 
 # 07/02
 * Memory puzzle
+
+# 07/06
+* Memory puzzle
+
+# 07/08
+* Memory puzzle
+
+# 07/15
+* Memory puzzle
+
