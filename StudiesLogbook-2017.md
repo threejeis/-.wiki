@@ -292,5 +292,9 @@ from import as
 # 07/30
 * Memory puzzle
 
+# 08/03
+* Memory puzzle
+
+
 
 
