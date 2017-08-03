@@ -293,7 +293,7 @@ from import as
 * Memory puzzle
 
 # 08/03
-* Memory puzzle
+* Sliding puzzle
 
 
 
