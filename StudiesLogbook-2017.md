@@ -295,6 +295,12 @@ from import as
 # 08/03
 * Sliding puzzle
 
+# 08/12
+* Sliding puzzle
+
+# 08/17
+* Silding puzzle
+
 
 
 
