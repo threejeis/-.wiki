@@ -303,5 +303,5 @@ from import as
 
 # 08/19
 * Sliding puzzle
-  Find out tile at mouse click
+  - Find out tile at mouse click
 
