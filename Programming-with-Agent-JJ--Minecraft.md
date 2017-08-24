@@ -1,3 +1,6 @@
+# Lecture Plan
+1. Setting up.
+
 # Setting up
 
 ## For AgentJJ
