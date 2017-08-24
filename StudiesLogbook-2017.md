@@ -305,3 +305,5 @@ from import as
 * Sliding puzzle
   - Find out tile at mouse click
 
+# 08/24
+* Set up python programming with Minecraft
