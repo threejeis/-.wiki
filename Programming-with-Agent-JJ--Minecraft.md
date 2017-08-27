@@ -20,3 +20,10 @@
 3. Install RaspberryJuice
 4. Install Python3
 5. Install py3minepy
+
+## Idea
+* How to make a block
+   * block-placing
+   * player-position
+* How to make a changing block
+   * loops
