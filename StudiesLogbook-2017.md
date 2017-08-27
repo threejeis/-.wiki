@@ -307,3 +307,8 @@ from import as
 
 # 08/24
 * Set up python programming with Minecraft
+
+# 08/27
+* Sliding puzzle
+  - Sliding animation
+
