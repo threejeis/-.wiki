@@ -21,7 +21,8 @@
 3. Install Spigot
 4. Install RaspberryJuice
 5. Install Python3
-6. Install py3minepy
+6. Install VirtualEnv
+7. Install py3minepi
 
 ## Idea
 * How to make a server
