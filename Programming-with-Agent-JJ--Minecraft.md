@@ -8,6 +8,7 @@
 * Vagrant
   * vagrant up
   * vagrant ssh
+  * vagrant status
 
 
 ## Things needed beforehand.
