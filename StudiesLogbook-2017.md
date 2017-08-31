@@ -312,3 +312,5 @@ from import as
 * Sliding puzzle
   - Sliding animation
 
+# 08/31
+* Set up python programming with Minecraft
