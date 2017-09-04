@@ -1,9 +1,15 @@
 # Studies
-## [Logbook](https://github.com/threejeis/-/wiki/StudiesLogbook)
 ## [Bash](https://github.com/threejeis/-/wiki/Bash)
-## [Vim](https://github.com/threejeis/-/wiki/Vim)
+
+## Dualshock 4
+* http://blog.mclemon.io/python-using-a-dualshock-4-with-pygame
+* http://www.nerdparadise.com/programming/pygamejoystick
+
+## [Logbook](https://github.com/threejeis/-/wiki/StudiesLogbook)
+
 ## Minecraft
 * https://github.com/py3minepi/py3minepi
+
 ## Pygame
 * Installing issues
   * https://bitbucket.org/pygame/pygame/issues/284/max-osx-el-capitan-using-the-deprecated
@@ -11,10 +17,8 @@
   * http://www.alexsilcock.net/notes/installing-python-3-pygame-and-pyopengl-on-mac-os-x-el-capitan/
   * Resolve with: http://www.alexsilcock.net/notes/installing-python-3-pygame-and-pyopengl-on-mac-os-x-el-capitan/
 * Minecraft like game: http://usingpython.com/pygame/
+## [Vim](https://github.com/threejeis/-/wiki/Vim)
 
-## Dualshock 4
-* http://blog.mclemon.io/python-using-a-dualshock-4-with-pygame
-* http://www.nerdparadise.com/programming/pygamejoystick
-
-
+## Python
+* https://www.youtube.com/watch?v=wf-BqAjZb8M
 
