@@ -318,3 +318,6 @@ from import as
 # 09/01
 * Set up python programming with Minecraft
   * First version.
+
+# 09/08
+* Set up python programming with Minecraft
