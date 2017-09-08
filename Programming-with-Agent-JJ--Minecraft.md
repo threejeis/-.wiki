@@ -16,13 +16,13 @@
 * Mac
 
 ## Things need to explain.
-1. Install Spigot - Minecraft server
+1. Install Spigot/CraftBukkit - Minecraft server
    * https://monkeyhacks.com/how-to-set-up-a-spigot-minecraft-server-on-linux/
 2. Install Java - Java program runner
 3. Install Homebrew - Package manager for mac
 4. Install Python - Python Program Runner
 
-5. Install RaspberryJuice - Spigot plugin to communicate with Python clients
+5. Install RaspberryJuice - Spigot/CraftBukkit plugin to communicate with Python clients
 6. Install Minecraft python client module
    * pip install "git+https://github.com/py3minepi/py3minepi"
 
