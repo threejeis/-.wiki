@@ -325,3 +325,6 @@ from import as
 # 09/09
 * Sliding puzzle
 
+# 09/15
+* Sliding puzzle
+
