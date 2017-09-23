@@ -328,3 +328,9 @@ from import as
 # 09/15
 * Sliding puzzle
 
+# 09/22
+* Set up python programming with Minecraft
+* Sliding puzzle
+
+# 09/23
+* Sliding puzzle
