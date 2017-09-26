@@ -19,3 +19,10 @@
 * Plugin: LocationSnapshot
 * Plugin: BackCmd with Save
 
+### Building
+* MyFirstBukkitPlugin
+* Enchanter and Permission
+* NoRain
+* MobEnhancer and Configuration
+* Teleportation and Saving
+
