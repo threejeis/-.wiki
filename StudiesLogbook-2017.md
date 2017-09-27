@@ -334,3 +334,18 @@ from import as
 
 # 09/23
 * Sliding puzzle
+
+# 09/27
+* ssh
+* virsh
+  * list[--all]
+  * start
+  * console
+  * ^] (exit console)
+* lein
+  * new
+  * javac
+  * clean
+* java
+  * -cp classpaths
+  * System.out.print()
