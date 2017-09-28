@@ -349,3 +349,6 @@ from import as
 * java
   * -cp classpaths
   * System.out.print()
+
+# 09/28
+* Simulate
