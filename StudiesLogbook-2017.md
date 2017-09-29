@@ -346,9 +346,14 @@ from import as
   * new
   * javac
   * clean
+  * jar
 * java
   * -cp classpaths
   * System.out.print()
 
 # 09/28
 * Simulate
+
+# 09/29
+* Minecraft Java plugin
+* touch
