@@ -26,3 +26,15 @@
 * MobEnhancer and Configuration
 * Teleportation and Saving
 
+
+### Essentials
+* give
+* time
+* feed
+* heal
+* god
+* balance / bal
+* eco give player amount
+* eco take player amount
+* pay player amount
+* sell hand amount
