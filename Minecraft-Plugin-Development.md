@@ -33,8 +33,29 @@
 * feed
 * heal
 * god
+
 * balance / bal
 * eco give player amount
 * eco take player amount
 * pay player amount
-* sell hand amount
+* sell item amount
+* setworth item amount
+* worth item
+
+* clearinvertory player
+* compass
+* message / msg player text
+* r text
+* itemdb [item]
+* pt [command]
+
+* ban player reason
+* unban player
+* tempban player time
+* spawnmob mob amount
+* invsee [player]
+* mute player time
+* socialspy
+* kickall
+
+* tp part or all of player name
