@@ -59,3 +59,12 @@
 * kickall
 
 * tp part or all of player name
+* tpa player
+* tpaccept
+* tpdecline
+* tpo player
+* tptoggle
+* sethome
+* home
+* setwarp name
+* warp name
