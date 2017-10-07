@@ -68,3 +68,6 @@
 * home
 * setwarp name
 * warp name
+
+* set spawn [name]
+* spawn
