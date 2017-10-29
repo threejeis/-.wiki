@@ -38,7 +38,7 @@
 * eco give player amount
 * eco take player amount
 * eco set player amount
-* eco reset player amount
+* eco reset player
 * pay player amount
 * sell item amount
 * setworth item amount
