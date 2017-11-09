@@ -1,6 +1,9 @@
 # Studies
 ## [Bash](https://github.com/threejeis/-/wiki/Bash)
 
+## Clojure
+* http://www.parens-of-the-dead.com/
+
 ## Dualshock 4
 * http://blog.mclemon.io/python-using-a-dualshock-4-with-pygame
 * http://www.nerdparadise.com/programming/pygamejoystick
@@ -21,4 +24,3 @@
 
 ## Python
 * https://www.youtube.com/watch?v=wf-BqAjZb8M
-
