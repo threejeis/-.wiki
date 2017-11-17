@@ -394,3 +394,16 @@ from import as
 
 # 10/27
 * Wormy
+
+# 11/03
+
+# 11/05
+
+# 11/10
+* Wormy
+
+# 11/12
+* Teleport plugin
+
+# 11/17
+* Tetris
