@@ -12,6 +12,7 @@
 
 ## Minecraft
 * https://github.com/py3minepi/py3minepi
+* http://www.minecraft-schematics.com/
 
 ## Pygame
 * Installing issues
