@@ -14,6 +14,9 @@
 * https://github.com/py3minepi/py3minepi
 * http://www.minecraft-schematics.com/
 
+### Forge
+* Example: https://github.com/Choonster-Minecraft-Mods/TestMod3
+
 ## Pygame
 * Installing issues
   * https://bitbucket.org/pygame/pygame/issues/284/max-osx-el-capitan-using-the-deprecated
