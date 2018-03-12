@@ -8,3 +8,5 @@
 
 # 03/13
 - 07:27 Pygame
+  - Chimp Sprite
+- 08:46 Done
