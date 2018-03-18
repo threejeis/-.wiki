@@ -1,4 +1,4 @@
 Log Book For Typist
 
 # 18th March 2018
-  # 5:21 - T5
+  # T5 5:21 - 5:37
