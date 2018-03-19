@@ -18,3 +18,5 @@
 
 # 03/20
 - 07:42 Pygame
+  - Chimp Movement
+- 8:55 Done
