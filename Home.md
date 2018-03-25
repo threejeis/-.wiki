@@ -17,6 +17,17 @@
 ### Forge
 * Example: https://github.com/Choonster-Minecraft-Mods/TestMod3
 * https://github.com/devoxx4kids/materials/blob/master/workshops/minecraft/readme-forge.asciidoc
+* Blockstates
+  * defaults
+    ```
+    defaults {
+      "textures": {
+        "all": "blocks/dirt"
+      }
+    }
+    ```
+  * generate variants from properties
+  * submodel
 
 ## Pygame
 * Installing issues
