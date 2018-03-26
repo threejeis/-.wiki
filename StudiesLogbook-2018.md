@@ -33,4 +33,5 @@
 
 # 03/27
 - 07:16 Pygame
-  - 
+  - Chimp Rotation
+- 8:54 Done             
