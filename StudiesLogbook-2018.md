@@ -43,3 +43,5 @@
 
 # 04/03
 - 07:06 Pygame
+  - Chimp Punching
+- 08:48 Done
