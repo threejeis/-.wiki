@@ -28,6 +28,7 @@
     ```
   * generate variants from properties
   * submodel
+* http://greyminecraftcoder.blogspot.com.au/2015/05/troubleshooting-block-and-item.html
 
 ## Pygame
 * Installing issues
