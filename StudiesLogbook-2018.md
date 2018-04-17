@@ -55,3 +55,6 @@
 - 07:15 Minecraft Forge
   - Parent Removal
 - 08:37 Done
+
+# 04/17
+- 12:24 Pygame
