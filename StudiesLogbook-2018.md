@@ -48,7 +48,7 @@
 
 # 04/10
 - 07:10 Pygame
- - Chimp
+  - Chimp
 - 08:52 Done
 
 # 04/12
