@@ -58,3 +58,5 @@
 
 # 04/17
 - 12:24 Pygame
+  - Chimp Score
+- 14:37 Done
