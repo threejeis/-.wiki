@@ -65,3 +65,6 @@
 - 11:30 Minecraft Forge
   - Ender Block Variants
 - 13:20 Done
+
+# 05/01
+- 07:06 Python
