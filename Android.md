@@ -8,5 +8,6 @@ export ANDROID_SDK_ROOT=/usr/local/share/android-sdk
 export ANDROID_NDK_HOME=/usr/local/share/android-ndk
 ```
 
+* https://medium.com/@cesarmcferreira/mastering-the-terminal-side-of-android-development-e7520466c521
 * https://medium.com/@authmane512/how-to-build-an-apk-from-command-line-without-ide-7260e1e22676
 * https://android.jlelse.eu/how-i-reduced-my-android-build-times-by-89-4242e51ce946
