@@ -88,3 +88,5 @@
 
  # 05/19
 - 12:27 Android App
+  - GeoQuiz Layout
+- 14:08 Done
