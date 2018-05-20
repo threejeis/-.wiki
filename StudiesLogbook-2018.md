@@ -86,7 +86,12 @@
   - GeoQuiz Activity
 - 08:30 Done
 
- # 05/19
+# 05/19
 - 12:27 Android App
   - GeoQuiz Layout
 - 14:08 Done
+
+# 05/20
+- 14:14 Android App
+  - GeoQuiz Button
+- 
