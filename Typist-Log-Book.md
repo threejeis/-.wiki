@@ -10,4 +10,4 @@ Log Book For Typist
 * T7 7:00 P.M. - 7:38 P.M.
 
 # 20th May 2018
-* T8 3:27 P.M. -
+* T9 3:27 P.M. -
