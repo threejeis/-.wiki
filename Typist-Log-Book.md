@@ -8,3 +8,6 @@ Log Book For Typist
 
 # 31st March 2018
 * T7 7:00 P.M. - 7:38 P.M.
+
+# 20th May 2018
+* T8 3:27 P.M. -
