@@ -95,3 +95,6 @@
 - 14:14 Android App
   - GeoQuiz Button
 - 18:19 Done
+
+# 05/22
+- 07:54 Pygame
