@@ -109,3 +109,5 @@
 
 # 05/27
 - 15:57 Android App
+  - GeoQuiz Next & Previous Button
+- 18:46 Done
