@@ -18,3 +18,4 @@ export ANDROID_NDK_HOME=/usr/local/share/android-ndk
 | Maximize/minimize editor | Control + Command + F12 |
 | Find class | Command + O |
 | Find file  | Command + Shift + O |
+| Toggle design / text view | Control + Shift + <- / -> |
