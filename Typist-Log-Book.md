@@ -11,3 +11,6 @@ Log Book For Typist
 
 # 20th May 2018
 * T9 3:27 P.M. - 3:41 P.M.
+
+# 3rd June 2018
+* T10 11:59 P.M. -
