@@ -21,3 +21,8 @@ export ANDROID_NDK_HOME=/usr/local/share/android-ndk
 | Toggle design / text view | Control + Shift + <- / -> |
 | Return to editor window from a tool window | Esc |
 | Hide active or last active tool window | Shift + Esc |
+| Comment/uncomment with line comment | Command + / |
+| Comment/uncomment with block comment | Command + Shift + / |
+| Override methods | Control + O |
+| Implement methods | Control + I |
+| Quick documentation lookup | Control + J |
