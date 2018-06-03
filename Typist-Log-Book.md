@@ -13,4 +13,4 @@ Log Book For Typist
 * T9 3:27 P.M. - 3:41 P.M.
 
 # 3rd June 2018
-* T10 11:59 P.M. -
+* T10 11:59 A.M. - 12:19 A.M.
