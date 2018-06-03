@@ -19,3 +19,5 @@ export ANDROID_NDK_HOME=/usr/local/share/android-ndk
 | Find class | Command + O |
 | Find file  | Command + Shift + O |
 | Toggle design / text view | Control + Shift + <- / -> |
+| Return to editor window from a tool window | Esc |
+| Hide active or last active tool window | Shift + Esc |
