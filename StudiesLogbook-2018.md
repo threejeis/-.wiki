@@ -111,3 +111,6 @@
 - 15:57 Android App
   - GeoQuiz Next & Previous Button
 - 18:46 Done
+
+# 06/03
+- 12:36 Android App
