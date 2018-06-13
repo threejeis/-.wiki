@@ -128,3 +128,6 @@
 - 10:50 Android App & jMonkeyEngine
   - jMonkeyEngine Android Compatability
 - 12:44 Done
+
+# 06/14
+- 07:38 Pygame
