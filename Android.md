@@ -29,5 +29,10 @@ export ANDROID_NDK_HOME=/usr/local/share/android-ndk
 | Move Caret to Matching Brace | Control + M |
 | Start New Line | Shift + Enter |
 | Jump to source | F4 / Command + Down Arrow |
+| Goto Declaration | Command + b |
+| Go to Implementation | Command + Option + b |
+| Go to Type Declaration | Command + Shift + b |
+| Go to Super | Command + u |
 | Navigate Tab Back/Forward | Command + [/] |
+| Navigate Back/Forward | Command + Option + <-/-> |
 | Go to last edit location | Command + Shift + Backspace |
