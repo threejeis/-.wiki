@@ -36,3 +36,4 @@ export ANDROID_NDK_HOME=/usr/local/share/android-ndk
 | Navigate Tab Back/Forward | Command + [/] |
 | Navigate Back/Forward | Command + Option + <-/-> |
 | Go to last edit location | Command + Shift + Backspace |
+| Duplicate current line or selection | Command + D |
