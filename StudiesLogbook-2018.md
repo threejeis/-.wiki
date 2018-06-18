@@ -143,3 +143,6 @@
 - 13:37 jMonkeyEngine
   - Hello Assets
 - 16:19 Done
+
+# 06/19
+- 07:35 Pygame
