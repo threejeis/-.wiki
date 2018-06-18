@@ -146,3 +146,5 @@
 
 # 06/19
 - 07:35 Pygame
+  - Alien Bombing
+- 08:52 Done
