@@ -148,3 +148,6 @@
 - 07:35 Pygame
   - Alien Bombing
 - 08:52 Done
+
+# 06/21
+- 07:34 Android App
