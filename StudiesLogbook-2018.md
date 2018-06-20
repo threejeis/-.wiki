@@ -151,3 +151,5 @@
 
 # 06/21
 - 07:34 Android App
+  - Cheat Activity
+- 09:00 Done
