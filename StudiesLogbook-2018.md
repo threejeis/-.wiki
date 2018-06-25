@@ -153,3 +153,6 @@
 - 07:34 Android App
   - Cheat Activity
 - 09:00 Done
+
+# 06/26
+- 07:26 Pygame
