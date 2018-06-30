@@ -26,6 +26,15 @@
 | Select Ring | Ctl + Alt + Click |
 | Separate to a New Object | p |
 
+## Object Mode
+| Action | Keys |
+| --- | --- |
+| Duplicate | Shift + d |
+| Duplicate Linked | Alt + b |
+| Hide Area | h |
+| Unhide Selection | Shift + h |
+| Unhide All | Alt + h |
+
 ## Rendering
 | Action | Keys |
 | --- | --- |
@@ -35,9 +44,6 @@
 ## Sculpting
 | Action | Keys |
 | --- | --- |
-| Hide Area | h |
-| Unhide Selection | Shift + h |
-| Unhide All | Alt + h |
 
 ## Selection
 | Action | Keys |
@@ -45,4 +51,3 @@
 | Select/Deselect All | a |
 | Box Select | b |
 | Circle Select | c | 
-
