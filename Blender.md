@@ -2,10 +2,12 @@
 ## Basic Navigation
 | Action | Keys |
 | --- | --- |
+| Add Object | Shift + a |
 | Go to Selected Object | Numberpad . |
 | Zoom to Show All Object | Home |
 | Object Properties | n |
 | Reset 3D Cursor | Shift + c |
+| Search | space |
 | Toolbar | t |
 
 ## Edit Mode
