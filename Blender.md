@@ -10,6 +10,12 @@
 | Search | space |
 | Toolbar | t |
 
+## Chaning View
+| Action | Keys |
+| --- | --- |
+| Wireframe/Solid View | z |
+| Rendered View | Shift + z |
+
 ## Edit Mode
 | Action | Keys |
 | --- | --- |
@@ -24,3 +30,11 @@
 | Action | Keys |
 | --- | --- |
 | Render | Ctl + F12 |
+
+## Selection
+| Action | Keys |
+| --- | --- |
+| Select/Deselect All | a |
+| Box Select | b |
+| Circle Select | c |
+
