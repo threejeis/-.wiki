@@ -30,6 +30,7 @@
 | Action | Keys |
 | --- | --- |
 | Render | Ctl + F12 |
+| Cycle Render Slot | j |
 
 ## Selection
 | Action | Keys |
