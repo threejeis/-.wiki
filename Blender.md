@@ -32,10 +32,17 @@
 | Render | Ctl + F12 |
 | Cycle Render Slot | j |
 
+## Sculpting
+| Action | Keys |
+| --- | --- |
+| Hide Area | h |
+| Unhide Selection | Shift + h |
+| Unhide All | Alt + h |
+
 ## Selection
 | Action | Keys |
 | --- | --- |
 | Select/Deselect All | a |
 | Box Select | b |
-| Circle Select | c |
+| Circle Select | c | 
 
