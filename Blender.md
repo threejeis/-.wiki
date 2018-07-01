@@ -23,6 +23,7 @@
 | Edge Slide | G,G |
 | Edit/Object Mode | Tab |
 | Extrude | e |
+| Inset | i |
 | Proportional Falloff | o |
 | Select Edge Loop | Alt + Click |
 | Select Ring | Ctl + Alt + Click |
