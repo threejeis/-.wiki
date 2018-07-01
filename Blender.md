@@ -19,6 +19,8 @@
 ## Edit Mode
 | Action | Keys |
 | --- | --- |
+| Create Loopcut | Ctrl + r |
+| Edge Slide | G,G |
 | Edit/Object Mode | Tab |
 | Extrude | e |
 | Proportional Falloff | o |
