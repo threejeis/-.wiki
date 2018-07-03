@@ -160,7 +160,9 @@
 
 # 06/28
 - 07:21 Android App
-...
+- 09:00 Done
 
 # 07/04
 - 07:20 Pygame
+  - Tank Vibration
+- 08:59 Done
