@@ -169,3 +169,5 @@
 
 # 07/05
 - 07:28 Android App
+  - Software Concept
+- 08:52 Done
