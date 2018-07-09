@@ -184,3 +184,5 @@
 
 # 07/10
 - 07:44 Pygame
+  - Platformer Player
+- 09:56
