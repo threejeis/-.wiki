@@ -190,4 +190,7 @@
 # 07/11
 - 11:06 jMonkeyEngine
   - Cube Control
-- 13:50
+- 13:50 Done
+
+# 07/12
+- 07:40 Android App
