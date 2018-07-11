@@ -185,7 +185,9 @@
 # 07/10
 - 07:44 Pygame
   - Platformer Player
-- 09:56
+- 09:56 Done
 
 # 07/11
 - 11:06 jMonkeyEngine
+  - Cube Control
+- 13:50
