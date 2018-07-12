@@ -194,3 +194,5 @@
 
 # 07/12
 - 07:40 Android App
+  - Judgement Toast
+- 10:03 Done
