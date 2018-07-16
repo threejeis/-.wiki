@@ -198,4 +198,6 @@
 - 10:03 Done (CHEAT ACTIVITY ROTATION PROBLEM NOT FINISHED)
 
 # 07/17
-- 07:17
+- 07:17 Pygame
+  - Create Wall
+- 08:13 Done
