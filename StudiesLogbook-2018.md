@@ -201,3 +201,6 @@
 - 07:17 Pygame
   - Create Wall
 - 08:13 Done
+
+# 07/18
+- 07:22 Android App
