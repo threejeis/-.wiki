@@ -41,3 +41,5 @@ export ANDROID_NDK_HOME=/usr/local/share/android-ndk
 | Reformat code	 | Command + Option + L |
 | Select Word at Caret | Option + Up |
 | Synchronize | Command + Option + Y |
+| Go to next splitter | Option + -> |
+| Go to previous splitter | Option + Shift + -> |
