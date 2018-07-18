@@ -195,7 +195,7 @@
 # 07/12
 - 07:40 Android App
   - Judgement Toast
-- 10:03 Done (CHEAT ACTIVITY ROTATION PROBLEM NOT FINISHED)
+- 10:03 Done
 
 # 07/17
 - 07:17 Pygame
@@ -204,3 +204,5 @@
 
 # 07/18
 - 07:22 Android App
+  - Cheat Activity Missing Judgement
+- 08:23 Done
