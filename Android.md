@@ -40,3 +40,4 @@ export ANDROID_NDK_HOME=/usr/local/share/android-ndk
 | Delete current line | Command + Backspace |
 | Reformat code	 | Command + Option + L |
 | Select Word at Caret | Option + Up |
+| Synchronize | Command + Option + Y |
