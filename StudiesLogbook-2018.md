@@ -209,3 +209,5 @@
 
 # 07/24
 - 07:21 Pygame
+  - Clean Up Overlapping Walls
+- 08:51 Done
