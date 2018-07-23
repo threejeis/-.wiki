@@ -206,3 +206,6 @@
 - 07:22 Android App
   - Cheat Activity Missing Judgement
 - 08:23 Done
+
+# 07/24
+- 07:21 Pygame
