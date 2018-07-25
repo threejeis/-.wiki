@@ -211,3 +211,6 @@
 - 07:21 Pygame
   - Clean Up Overlapping Walls
 - 08:51 Done
+
+# 07/26
+- 07:14 Android App
