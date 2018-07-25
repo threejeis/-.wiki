@@ -43,3 +43,4 @@ export ANDROID_NDK_HOME=/usr/local/share/android-ndk
 | Synchronize | Command + Option + Y |
 | Go to next splitter | Option + -> |
 | Go to previous splitter | Option + Shift + -> |
+| Resize active tool window | Command + Shift + Up / Down |
