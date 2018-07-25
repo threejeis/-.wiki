@@ -214,3 +214,5 @@
 
 # 07/26
 - 07:14 Android App
+  - Debugging CheatActivity Rotation Bug (WIP)
+- 07:59 Done
