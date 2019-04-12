@@ -13,7 +13,6 @@
   * Cmd+Option+Shift-Enter: Switching assistant editor
   * Cmd+Shift-J: Highlight the file you are currently editing
   * Cmd-0 / Cmd+Option-0: Toggle the navigator/utilities visibility
-  * 
 
 # Tutorials
 * https://codewithchris.com/xcode-tutorial/
