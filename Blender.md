@@ -1,7 +1,8 @@
 # Keymap 2.8
 
 | Action | Keys |
-| Pan | Shift + PressMiddle |
+| Pan | Shift + MiddleButton |
+
 
 
 # Keymap 2.7
