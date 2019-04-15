@@ -1,4 +1,10 @@
-# Keymap
+# Keymap 2.8
+
+| Action | Keys |
+| Pan | Shift + PressMiddle |
+
+
+# Keymap 2.7
 ## Basic Navigation
 | Action | Keys |
 | --- | --- |
