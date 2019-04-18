@@ -14,6 +14,14 @@
 | 180 Z Rotation (X Rotation in Z orthographic) | Numpad 9 (9) |
 | Camera View | Numpad 0 (0) |
 | -Y Orthographic View | Ctrl + Numpad 1 (Ctrl + 1) |
+| -X Orthographic View | Ctrl + Numpad 3 (Ctrl + 3) |
+| -Z Orthographic View | Ctrl + Numpad 7 (Ctrl + 7) |
+
+| View Selected | Numpad . (Custom: Ctrl + 5) |
+| View Local | / |
+
+
+
 
 
 
