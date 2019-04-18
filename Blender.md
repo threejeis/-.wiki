@@ -3,19 +3,19 @@
 | Action | Keys |
 | --- | --- |
 | Pan | Shift + MiddleButton |
-| Y Orthographic View | Numpad 1 (1) |
+| Front(Y Orthographic) View | Numpad 1 (1) |
 | Clockwise X Rotation | Numpad 2 (2) |
-| X orthographic View | Numpad 3 (3) |
+| Right(X orthographic) View | Numpad 3 (3) |
 | Anti Clockwise Z Rotation | Numpad 4 (4) |
 | Toggle Orthographic/Perspective | Numpad 5 (5) |
 | Clockwise Z Rotation | Numpad 6 (6) |
-| Z orthographic View | Numpad 7 (7) |
-| Anti Clockwise X Rotation | Numpad 8 (8) |
+| Top(Z orthographic) View | Numpad 7 (7) |
+| Anti Cockwise X Rotation | Numpad 8 (8) |
 | 180 Z Rotation (X Rotation in Z orthographic) | Numpad 9 (9) |
 | Camera View | Numpad 0 (0) |
-| -Y Orthographic View | Ctrl + Numpad 1 (Ctrl + 1) |
-| -X Orthographic View | Ctrl + Numpad 3 (Ctrl + 3) |
-| -Z Orthographic View | Ctrl + Numpad 7 (Ctrl + 7) |
+| Back(-Y Orthographic) View | Ctrl + Numpad 1 (Ctrl + 1) |
+| Left(-X Orthographic) View | Ctrl + Numpad 3 (Ctrl + 3) |
+| Bottom(-Z Orthographic) View | Ctrl + Numpad 7 (Ctrl + 7) |
 
 | View Selected | Numpad . (Custom: Ctrl + 5) |
 | View Local | / |
