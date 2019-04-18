@@ -18,6 +18,7 @@
 | Bottom(-Z Orthographic) View | Ctrl + Numpad 7 (Ctrl + 7) |
 | View Selected | Numpad . (Custom: Ctrl + 5) |
 | View Local | / |
+| Toggle X-Ray | Alt + g |
 
 # Keymap 2.7
 ## Basic Navigation
