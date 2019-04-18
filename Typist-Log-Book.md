@@ -17,3 +17,6 @@ Log Book For Typist
 
 # 15th April 2019
 * T11 ?:?? A.M. - 9:28 A.M.
+
+# 18th April 2019
+* T12 ?:?? A.M. - 10:30 A.M.
