@@ -18,4 +18,5 @@
 - Timber Tree
 
 # 04/18
-10:36 AM -
+10:36 AM - 12:30 PM
+- C Hard Wat Chapter 6 - 7
