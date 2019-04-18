@@ -1,7 +1,20 @@
 # Keymap 2.8
 
 | Action | Keys |
+| --- | --- |
 | Pan | Shift + MiddleButton |
+| Y Orthographic View | Numpad 1 (1) |
+| Clockwise X Rotation | Numpad 2 (2) |
+| X orthographic View | Numpad 3 (3) |
+| Anti Clockwise Z Rotation | Numpad 4 (4) |
+| Toggle Orthographic/Perspective | Numpad 5 (5) |
+| Clockwise Z Rotation | Numpad 6 (6) |
+| Z orthographic View | Numpad 7 (7) |
+| Anti Clockwise X Rotation | Numpad 8 (8) |
+| 180 Z Rotation (X Rotation in Z orthographic) | Numpad 9 (9) |
+| Camera View | Numpad 0 (0) |
+| -Y Orthographic View | Ctrl + Numpad 1 (Ctrl + 1) |
+
 
 
 
