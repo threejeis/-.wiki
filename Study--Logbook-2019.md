@@ -22,4 +22,5 @@
 - C Hard Way Chapter 6 - 7
 
 # 04/20
-05:24 PM - 
+05:24 PM - 07:45 PM
+- Timber Bee
