@@ -26,4 +26,5 @@
 - Timber Bee
 
 # 04/21
-08:34 AM - 
+08:34 AM - 10:00 AM
+- C Hard Way Chapter 8 - 11
