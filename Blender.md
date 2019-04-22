@@ -19,6 +19,8 @@
 | View Selected | Numpad . (Custom: Ctrl + 5) |
 | View Local | / |
 | Toggle X-Ray | Alt + g |
+| Toggle Toolbar | T |
+| Toggle Sidebar | N |
 
 # Keymap 2.7
 ## Basic Navigation
