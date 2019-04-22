@@ -23,3 +23,6 @@
 
 * Modeling an Ornamental Shield in Blender (2.8) - by CG Cookie - Blender Training
   https://www.youtube.com/watch?v=UfI7VLW1BJY
+
+* Blender 2.8 Beginner Tutorial Playlist (20+ videos)
+  https://www.youtube.com/watch?v=pVqv1NBI-Co&list=PLYVR0A4acpNbm91RK_9l-P6dv2jPuUHU7P
