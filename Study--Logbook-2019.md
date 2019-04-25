@@ -30,4 +30,5 @@
 - C Hard Way Chapter 8 - 11
 
 # 04/25
-10:21 AM
+10:21 AM - 11:45 AM
+- C rand & srand
