@@ -34,4 +34,5 @@
 - C rand & srand
 
 # 04/26
-06:19 PM -
+06:19 PM - 08:58 PM
+- C Hard Way Chapter 12 - 15
