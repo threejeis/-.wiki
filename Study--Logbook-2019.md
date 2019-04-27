@@ -38,4 +38,5 @@
 - C Hard Way Chapter 12 - 15
 
 # 04/27
-11:05 AM -
+11:05 AM - 01:14 PM
+- Timber Clouds
