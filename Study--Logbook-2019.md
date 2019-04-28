@@ -42,4 +42,7 @@
 - Timber Clouds
 
 # 04/28
-01:57 PM -
+01:57 PM - 04:53
+- C Hard Way Chapter 16
+- Heap & Stack
+- C/C++ Quiz Review
