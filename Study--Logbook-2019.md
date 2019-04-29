@@ -42,10 +42,13 @@
 - Timber Clouds
 
 # 04/28
-01:57 PM - 04:53
+01:57 PM - 04:53 PM
 - C Hard Way Chapter 16
 - Heap & Stack
 - C/C++ Quiz Review
 
 # 04/29
-02:17 PM -
+02:17 PM -  04:23 PM
+- Timber Cloud List
+- Timber Pause
+- Timber Start Text
