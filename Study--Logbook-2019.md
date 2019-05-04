@@ -55,6 +55,9 @@
 
 # 05/04
 10:28 AM - 11:08 AM
+- C Hard Way Chapter 17
+11:08 AM - 02:11 PM
 - Break
 - Food
-02:11 AM -
+02:11 AM - 03:07 PM
+- C Hard Way Chapter 17
