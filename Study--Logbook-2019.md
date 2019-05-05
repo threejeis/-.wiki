@@ -64,3 +64,7 @@
 
 # 05/05
 11:28 AM - 11:40 AM
+- Timber Score Clean Up
+11:40 AM - 12:02 PM
+- Break
+12:02 PM - 
