@@ -67,4 +67,5 @@
 - Timber Score Clean Up
 11:40 AM - 12:02 PM
 - Break
-12:02 PM - 
+12:02 PM - 02:16 PM
+- Timber Time Bar
