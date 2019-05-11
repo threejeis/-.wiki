@@ -71,4 +71,5 @@
 - Timber Time Bar
 
 # 05/11
-12:51 PM -
+12:51 PM - 2:51 PM
+- C Hard Way Chapter 17
