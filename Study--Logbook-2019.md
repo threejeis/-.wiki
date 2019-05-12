@@ -75,4 +75,5 @@
 - C Hard Way Chapter 17
 
 # 05/12
-08:12 PM - 
+08:12 PM - 09:35 PM
+- C Hard Way Chapter 17
