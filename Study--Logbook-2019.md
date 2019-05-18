@@ -79,4 +79,4 @@
 - C Hard Way Chapter 17
 
 # 05/18
-10:35 AM -
+10:35 AM - 11:53 AM
