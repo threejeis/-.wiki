@@ -89,4 +89,5 @@
 # 05/19
 10:57 AM - 12:52 PM
 - Timber Game Over
-07:40 PM -
+07:40 PM - 09:03 PM
+- Timber Sprite and State Seperation
