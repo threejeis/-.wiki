@@ -97,4 +97,5 @@
 - Timber Sprite and State Seperation
 
 # 05/26
-11:57 AM - 
+11:57 AM - 02:42 PM
+- C Hard Way Chapter 17
