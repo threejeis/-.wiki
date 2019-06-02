@@ -103,3 +103,6 @@
 # 06/01
 12:51 PM - 04:15 PM
 - Timber Display Branch
+
+# 06/02
+11:32 AM - 12:12 PM
