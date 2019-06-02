@@ -108,4 +108,4 @@
 11:32 AM - 12:12 PM
 - C Hard Way Chapter 17
 
-01:07 PM
+01:07 PM - 02:21 PM
