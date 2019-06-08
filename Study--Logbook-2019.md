@@ -112,4 +112,5 @@
 - C Hard Way Chapter 17
 
 # 06/08
-01:38 PM -
+01:38 PM - 04:12 PM
+- Timber Finish Branch
