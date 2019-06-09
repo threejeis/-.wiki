@@ -117,3 +117,6 @@
 
 # 06/09
 10:10 AM - 11:15 AM
+- C Hard Way Chapter 17
+
+11:38 AM -
