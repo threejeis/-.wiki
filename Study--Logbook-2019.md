@@ -123,4 +123,5 @@
 - C Hard Way Chapter 17
 
 # 06/22
-04:32 PM
+04:32 PM - 07:33 PM
+- Timber Player & Chop
