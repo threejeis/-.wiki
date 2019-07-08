@@ -136,3 +136,7 @@
 
 # 07/08
 01:07 PM - 01:50 PM
+- C Hard Way Chapter 17
+
+02:07 PM - 03:34 PM
+- C Hard Way Chapter 17
