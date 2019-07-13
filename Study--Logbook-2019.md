@@ -145,4 +145,5 @@
 - Zombie Arena Todo
 
 # 07/13
-10:45 AM
+10:45 AM - 12:04 PM
+- C Hard Way Chapter 17
