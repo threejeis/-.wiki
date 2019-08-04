@@ -157,4 +157,5 @@
 - Zombie Arena Player
 
 # 08/04
-08:59 AM -
+08:59 AM - 10:03 AM
+- C Hard Way Chapter 18
