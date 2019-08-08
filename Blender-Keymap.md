@@ -21,6 +21,7 @@
 | Toggle X-Ray | Alt + g |
 | Toggle Toolbar | T |
 | Toggle Sidebar | N |
+| | Control + Space |
 
 # Keymap 2.7
 ## Basic Navigation
