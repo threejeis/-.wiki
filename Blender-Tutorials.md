@@ -1,4 +1,8 @@
 # Tutorials
+
+* Blender Fundamentals 2.8 by Blender
+  https://www.youtube.com/watch?v=MF1qEhBSfq4&list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6
+
 * Guide to Blender 2.8 - Part 1: The Interface
   https://www.youtube.com/watch?v=lPVpg4_POww
 
