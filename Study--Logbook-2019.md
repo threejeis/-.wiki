@@ -165,4 +165,5 @@
 - Zombie Arena Player Movement
 
 # 08/11
-08:40 AM -
+08:40 AM - 09:36 AM
+- C Hard Way Chapter 19
