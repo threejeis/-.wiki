@@ -161,4 +161,5 @@
 - C Hard Way Chapter 18
 
 # 08/10
-11:17 AM -
+11:17 AM - 02:56 PM
+- Zombie Arena Player Movement
