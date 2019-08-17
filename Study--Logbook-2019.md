@@ -169,4 +169,7 @@
 - C Hard Way Chapter 19
 
 # 08/17
-01:09 PM -
+01:09 PM - 02:02 PM
+- Zombie Arena Player Movement
+
+02:31 PM
