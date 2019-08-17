@@ -172,4 +172,5 @@
 01:09 PM - 02:02 PM
 - Zombie Arena Player Movement
 
-02:31 PM
+02:31 PM - 03:23 PM
+- Zombie Arena Player Movement Restriction
