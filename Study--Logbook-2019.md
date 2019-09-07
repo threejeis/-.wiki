@@ -183,4 +183,5 @@
 12:30 PM - 02:24 PM
 - Zombie Arena Bullet
 
-02:53 PM -
+02:53 PM - 03:40 PM
+- Zombie Arena Bullet
