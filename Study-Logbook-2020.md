@@ -1,5 +1,5 @@
 # 9/28
-1:14 - 2:47
+1:14 PM - 2:47 PM
 
 Unreal Engine Download
 
@@ -9,4 +9,4 @@ Unreal Engine Course
 
 
 # 9/29
-11:31 - 
+11:31 AM - 1:12 PM
