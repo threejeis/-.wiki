@@ -11,5 +11,13 @@ Unreal Engine Course
 # 9/29
 11:31 AM - 1:12 PM
 
-Unity Unreal Engine 4 FPS Tutorial
+Udemy Unreal Engine 4 FPS Tutorial
 - Section 1 Part 1 - Section 1 Part 4
+
+# 9/30
+2:34 PM - 5:10 PM
+
+Udemy Unreal Engine 4 FPS Tutorial
+- Section 1 Part 5 - Section 1 Part 6
+
+Git Install and Setup
