@@ -23,7 +23,7 @@ Udemy Unreal Engine 4 FPS Tutorial
 Git Install and Setup
 
 # 10/1
-1:19 PM - 2: PM
+1:19 PM - 2:53 PM
 
 Udemy Unreal Engine 4 FPS Tutorial
 - Section 1 Part 7 - Section 1 Part 8
