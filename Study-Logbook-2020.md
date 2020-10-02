@@ -29,4 +29,7 @@ Udemy Unreal Engine 4 FPS Tutorial
 - Section 1 Part 7 - Section 1 Part 8
 
 # 10/2
-12:58 PM -
+12:58 PM - 2:15 PM
+
+Udemy Unreal Engine 4 FPS Tutorial
+- Section 1 Part 9 - Section 2 Part 12
