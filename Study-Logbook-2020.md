@@ -12,13 +12,13 @@ Unreal Engine Course
 11:31 AM - 1:12 PM
 
 Udemy Unreal Engine 4 FPS Tutorial
-- Section 1 Part 1 - Section 1 Part 4
+- Section 1 Part 1 - 4
 
 # 9/30
 2:34 PM - 5:10 PM
 
 Udemy Unreal Engine 4 FPS Tutorial
-- Section 1 Part 5 - Section 1 Part 6
+- Section 1 Part 5 - 6
 
 Git Install and Setup
 
@@ -26,7 +26,7 @@ Git Install and Setup
 1:19 PM - 2:53 PM
 
 Udemy Unreal Engine 4 FPS Tutorial
-- Section 1 Part 7 - Section 1 Part 8
+- Section 1 Part 7 - 8
 
 # 10/2
 12:58 PM - 2:15 PM
@@ -38,9 +38,10 @@ Udemy Unreal Engine 4 FPS Tutorial
 2:02 PM - 4:45 PM
 
 Udemy Unreal Engine 4 FPS Tutorial
-- Section 2 Part 13 - Section 2 Part 14.2
+- Section 2 Part 13 - Part 14.2
 
 # 10/6
-3:59 PM - 
+3:59 PM - 5:56 PM
 
 Udemy Unreal Engine 4 FPS Tutorial
+- Section 2 Part 15 - 18
