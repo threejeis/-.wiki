@@ -36,3 +36,11 @@ Udemy Unreal Engine 4 FPS Tutorial
 
 # 10/4
 2:02 PM - 4:45 PM
+
+Udemy Unreal Engine 4 FPS Tutorial
+- Section 2 Part 13 - Section 2 Part 14.2
+
+# 10/6
+3:59 PM - 
+
+Udemy Unreal Engine 4 FPS Tutorial
